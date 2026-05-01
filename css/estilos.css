@@ -70,7 +70,6 @@ footer {
 }
 
 section>div {
-
     display: flex;
 }
 
@@ -91,7 +90,6 @@ h2 {
     border: 1px solid #ccc;
     box-shadow: 2px 2px 6px #ccc;
     margin: 20px 10px;
-
 }
 
 .card>h3 {
@@ -146,7 +144,6 @@ input[type="submit"] {
     background-color: var(--color-principal);
     border: 2px solid #fff;
     color: #fff;
-
 }
 
 /*footer*/
@@ -182,5 +179,89 @@ footer ul {
     right: 0;
 }
 
-/*** Responsive */
+/* =====================
+   RESPONSIVE - TABLET
+   max-width: 768px
+   ===================== */
+@media (max-width: 768px) {
 
+    /* Las 3 cards pasan a columna, cada una ocupa el ancho completo */
+    #card-section>div {
+        flex-direction: column;
+    }
+
+    .card {
+        width: 100%;
+        margin: 10px 0;
+    }
+
+    /* El contenedor de contacto pasa a columna:
+       formulario arriba, datos de contacto abajo */
+    section>div {
+        flex-direction: column;
+    }
+
+    .formulario {
+        width: 100%;
+    }
+
+    .contacto {
+        width: 100%;
+        text-align: left; /* en columna queda mejor alineado a la izquierda */
+    }
+
+    /* El footer también pasa a columna */
+    footer {
+        flex-direction: column;
+    }
+
+    footer>div {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+}
+
+/* =====================
+   RESPONSIVE - MÓVIL
+   max-width: 450px
+   ===================== */
+@media (max-width: 450px) {
+
+    /* Menos padding general en secciones y footer */
+    section,
+    footer {
+        padding: 20px;
+    }
+
+    /* Header más bajo y título más chico */
+    .bg-header {
+        height: 200px;
+    }
+
+    .bg-header h1 {
+        font-size: 1.5rem;
+    }
+
+    /* Título de sección más chico */
+    h2 {
+        font-size: 1.5rem;
+    }
+
+    /* Cards con menos padding interno */
+    .card {
+        width: 100%;
+        padding: 15px;
+        margin: 8px 0;
+    }
+
+    /* Formulario y contacto con menos padding */
+    .formulario,
+    .contacto {
+        padding: 15px;
+    }
+
+    /* Formulario con menos padding interno */
+    form {
+        padding: 20px 20px 10px;
+    }
+}
